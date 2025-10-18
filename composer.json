@@ -1,0 +1,36 @@
+{
+    "name": "pulamizshop/laravel-datafaker",
+    "description": "Create fake customers, categories and products in Bagisto.",
+    "keywords": [
+        "pulamizshop",
+        "fake products",
+        "fake customers",
+        "fake categories"
+    ],
+    "homepage": "https://github.com/pulamizshop/laravel-data-faker",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "PulamizShop Data Faker",
+            "email": "support@bagisto.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PulamizShop\\Faker\\": "src"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "PulamizShop\\Faker\\Providers\\FakerServiceProvider"
+            ],
+            "aliases": {}
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
